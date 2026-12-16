@@ -6,8 +6,8 @@ the Delete Request and Opt-out Platform (DROP).
 
 ## Published projects
 
-1. Main story
-2. Show Your Work methodology
+1. [California's DROP tool makes it easy to remove your information from all data brokers at once. But many brokers missed the response deadline.](https://calmatters.org/economy/technology/2026/12/dozens-of-data-brokers-broke-californias-privacy-law/)
+2. [Show Your Work methodology](https://calmatters.org/show-your-work/2026/12/how-we-tested-the-states-data-deletion-request-tool-to-see-how-data-brokers-responded/)
 
 ## Data
 
