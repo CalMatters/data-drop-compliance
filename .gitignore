@@ -1,0 +1,7 @@
+# vis/ is its own git repository
+vis/
+
+# OS / Python / marimo
+.DS_Store
+__pycache__/
+__marimo__/
