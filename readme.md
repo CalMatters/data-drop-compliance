@@ -42,7 +42,7 @@ To view the notebook without editing it, run
 
 ## Contact and issues
 
-For bugs, unclear documentation, or questions, use [GitHub Issues](TK) or send
+For bugs, unclear documentation, or questions, use [GitHub Issues](https://github.com/CalMatters/data-drop-compliance/issues) or send
 us an [email](mailto:data@calmatters.org).
 
 ## Note on AI-assisted work
